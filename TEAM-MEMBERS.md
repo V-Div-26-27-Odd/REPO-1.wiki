@@ -1,7 +1,7 @@
 |sl.no| Name|
 |-----|-----|
-|     |pallavi somankoppa
-|     |CHAITRA SARAF
-|     |DEEPIKA H B
-|     |SHASHANK GOULI
-|     | BASAVARAJ JAMYAL
+| 05    |pallavi somankoppa
+|   33  |CHAITRA SARAF
+|  36   |DEEPIKA H B
+|   22  |SHASHANK GOULI
+|  21   | BASAVARAJ JAMYAL
