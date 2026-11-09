@@ -1,6 +1,6 @@
 |sl.no| Name|
 |-----|-----|
-| 05    |pallavi somankoppa
+| 05    |PALLAVI SOMANKOPPA
 |   31  |CHAITRA SARAF
 |  36   |DEEPIKA H B
 |   22  |SHASHANK GOULI
