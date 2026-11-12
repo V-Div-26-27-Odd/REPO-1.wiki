@@ -1,7 +1,7 @@
 function tree
-<img width="1600" height="783" alt="WhatsApp Image 2026-10-05 at 2 57 45 PM" src="https://github.com/user-attachments/assets/58619c15-8d65-4f18-8311-7f7472afbe4a" />
+<img width="1536" height="1024" alt="WhatsApp Image 2026-11-12 at 9 12 56 AM" src="https://github.com/user-attachments/assets/dfce36b8-9911-4e00-98df-4afa224c0ca9" />
 morphological chart
-<img width="1600" height="757" alt="image" src="https://github.com/user-attachments/assets/14b753e9-ff4a-4e9c-b41e-14857fd5a211" />
+<img width="1536" height="1024" alt="WhatsApp Image 2026-11-12 at 9 12 57 AM" src="https://github.com/user-attachments/assets/ef3bc16a-95cb-4ea1-8713-c5ef3e33884e" />
 generated concepts
 <img width="1600" height="900" alt="chart" src="https://github.com/user-attachments/assets/aeaea992-f71f-41c2-8bf0-bc23303ed9e2" />
 <img width="1599" height="899" alt="chart2" src="https://github.com/user-attachments/assets/3584272e-de26-4791-8a6d-63ddf9e7a6ea" />
