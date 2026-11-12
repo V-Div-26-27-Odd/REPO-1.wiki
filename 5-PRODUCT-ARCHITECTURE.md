@@ -20,7 +20,8 @@ PUGH CHART
 |score(-)|  |0|19|7|10|
 |total|   |31|-4|19|11|
 5.2selected design:design1
-<img width="1600" height="1187" alt="WhatsApp Image 2026-11-12 at 9 04 43 AM" src="https://github.com/user-attachments/assets/2fedabe0-56e0-416b-8bc6-11ceed19e6ce" />
+<img width="1600" height="865" alt="WhatsApp Image 2026-11-12 at 10 57 36 AM" src="https://github.com/user-attachments/assets/010dc148-edb5-4950-8664-f18d0ff2cca1" />
+
 
 
 5.3 product architecture
@@ -35,11 +36,14 @@ Collection Unit: Three sorting bins collect objects according to their respectiv
 Circuit Unit: Breadboard and connecting wires provide electrical connections between components.
 
 5.4 function clustering
-<img width="1408" height="768" alt="image_bf310543" src="https://github.com/user-attachments/assets/b453d174-c7fe-4b32-b608-b8549fb3675c" />
+<img width="1536" height="1024" alt="WhatsApp Image 2026-11-12 at 10 50 52 AM" src="https://github.com/user-attachments/assets/31b7f8cf-1f2a-44f7-8ccf-2bcb65cfb2fc" />
+
 
 
 interaction between subsystems
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3a938c63-0815-4993-9a41-ccff052e1f9a" />
+<img width="1677" height="592" alt="image" src="https://github.com/user-attachments/assets/be8103bd-a847-44eb-8bc3-b6656ccdfce0" />
+
+
 
 
 
