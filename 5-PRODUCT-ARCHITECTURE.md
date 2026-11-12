@@ -35,7 +35,8 @@ Collection Unit: Three sorting bins collect objects according to their respectiv
 Circuit Unit: Breadboard and connecting wires provide electrical connections between components.
 
 5.4 function clustering
-<img width="1264" height="843" alt="WhatsApp Image 2026-11-12 at 9 13 32 AM" src="https://github.com/user-attachments/assets/5a1abee2-bc57-457c-826d-1e820ff350cd" />
+<img width="1408" height="768" alt="image_bf310543" src="https://github.com/user-attachments/assets/b453d174-c7fe-4b32-b608-b8549fb3675c" />
+
 
 interaction between subsystems
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3a938c63-0815-4993-9a41-ccff052e1f9a" />
