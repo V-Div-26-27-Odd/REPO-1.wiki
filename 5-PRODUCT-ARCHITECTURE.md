@@ -1,12 +1,10 @@
 1 hopper : used to collect inputs
-2 vibrator : to vibrate the mesh
-3 mesh: to sort grains
-4 bin: to collect outputs
-5 bower: to blow dust particles
-6 sensor: to sense foreign particles
-7 conveyor belt: this belt moves materials
-8 air jet: this is used to put grains on right bin
-9 dc motor: used for all operators
+2 color sensor:to sense the colored object
+3 bin: to collect outputs
+4 conveyor belt: this belt moves materials
+5  servo motor:for linkage mechanism
+6 Ardiono UNO :to send the message to servo motor
+7 dc motor: used for all operators
  
   
 
@@ -26,9 +24,8 @@ PUGH CHART
 
 
 5.3 product architecture
-Base: Wooden base provides structural support to the machine.
-Frame: Aluminium profiles and M6 rods form the supporting structure.
-Platform: Acrylic sheet acts as the mounting platform for components.
+Base: conveyor belt
+Frame: feeder which is held by the supporter
 Sensing Unit: TCS3200 colour sensor detects the colour of objects.
 Control Unit: Arduino Uno processes the colour sensor signals.
 Sorting Mechanism: SG90 servo motors operate the servo controller arms to direct objects.
