@@ -1,5 +1,5 @@
 COLOR SORTING MACHINE :-
-|Flow chart|
+1.FLOW CHART:-
 <img width="1122" height="726" alt="image" src="https://github.com/user-attachments/assets/bcad2d54-9ab1-4e9c-8606-4e4019b00be1" />
 
 |2D diagram of each component|
@@ -7,7 +7,7 @@ COLOR SORTING MACHINE :-
 <img width="711" height="482" alt="image of component jpg" src="https://github.com/user-attachments/assets/70975856-8f6f-4f1a-a480-4c1c36521e00" />
 <img width="1024" height="1045" alt="adopter" src="https://github.com/user-attachments/assets/87b8fc5e-0180-45c6-bb7e-8bfbf3180c5f" />
 
-|bill of material|
+2.BILL OF MATERIAL:-
 Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty | Fabrication process if needed
 -- | -- | -- | -- | -- | -- | --
 1 | Tube |   | Acrylic sheet | 140mm lenth dia 45mm | 1 |  
@@ -25,7 +25,7 @@ Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Spec
 13 | base plate |   | foam | 400mm by 180mm thickness 5mm |   |  
 14 | coins |   | plastic | 6mm dia | several | 3D printers |
 
-|Circuit Diagram|
+3.CIRCUIT DIAGRAM:-
 <img width="1600" height="900" alt="circuit" src="https://github.com/user-attachments/assets/c9374f2a-d8eb-4f8a-8944-8fa11f1bf0cd" />
 
 
