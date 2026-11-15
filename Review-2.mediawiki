@@ -22,7 +22,8 @@ Sl. No.	Part Name / drawing	Person Responsible	Name of the material	Specificatio
 11	collection bin		plastic	dia 85mm lenght 65mm	3	3D printers
 12	linkers 		plastic 	arc radius 3mm	2	
 13	base plate		foam	400mm by 180mm thickness 5mm		
-14	coins		plastic	6mm dia	several	3D printers
+14	coins		plastic	6mm dia	several	3D printers	
+		
 
 4.CIRCUIT DIAGRAM:-
 <img width="1600" height="900" alt="circuit" src="https://github.com/user-attachments/assets/c9374f2a-d8eb-4f8a-8944-8fa11f1bf0cd" />
