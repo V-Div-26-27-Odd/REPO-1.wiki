@@ -7,7 +7,7 @@ COLOR SORTING MACHINE :-
 <img width="711" height="482" alt="image of component jpg" src="https://github.com/user-attachments/assets/70975856-8f6f-4f1a-a480-4c1c36521e00" />
 <img width="1024" height="1045" alt="adopter" src="https://github.com/user-attachments/assets/87b8fc5e-0180-45c6-bb7e-8bfbf3180c5f" />
 
-3.BILL OF MATERIAL:-
+3.BILL OF MATERIAL:
 Sl. No.	Part Name / drawing	Person Responsible	Name of the material	Specification	Qty	Fabrication process if needed
 1	Tube		Acrylic sheet	140mm lenth dia 45mm	1	
 2	conveyor belt		rubber	360mm	1	
