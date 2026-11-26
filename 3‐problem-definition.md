@@ -10,7 +10,8 @@ Core System Components
 • Bottom Servo Motor (Guide/Collection): Rotates a guide rail, funnel, or ramp to a specific angular position corresponding to the detected color category, dropping the object into its matching bin.
 
 NEED STATEMENT
-##3.1 : QUESTION AND ANSWERS 
+## 3.1 : QUESTION AND ANSWERS 
+
  |QUESTIONS    | ANSWERS  |
  |-------------|----------|
  | which type of sorting machine?| color sorting machine|
