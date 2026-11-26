@@ -9,8 +9,8 @@ Core System Components
 • Top Servo Motor (Feed/Positioning): Moves the object from the loading platform or chute into the scanning position directly beneath the color sensor.
 • Bottom Servo Motor (Guide/Collection): Rotates a guide rail, funnel, or ramp to a specific angular position corresponding to the detected color category, dropping the object into its matching bin.
 
-NEED STATEMENT 👍 
-3.1 : QUESTION AND ANSWERS 
+NEED STATEMENT
+##3.1 : QUESTION AND ANSWERS 
  |QUESTIONS    | ANSWERS  |
  |-------------|----------|
  | which type of sorting machine?| color sorting machine|
@@ -35,7 +35,7 @@ NEED STATEMENT 👍
 
 
 
-3.2 basic survey and requirements
+##3.2 basic survey and requirements
 
 1. Basic Preliminary Survey
 
@@ -70,7 +70,7 @@ Software & Calibration Requirements
 • Calibration Routine: A test sketch to record baseline Red, Green, and Blue pulse-width values for each target color under final operating lighting.
 • Threshold Logic: Conditional statements (if-else or switch-case) in the main loop to map measured RGB ranges to specific servo angles.
 
-3.3 identifying clients objectives
+##3.3 identifying clients objectives
 
 Key Clients and Target Industries
 
@@ -94,19 +94,21 @@ Common Objects Sorted by Scale
 • Confectionery: Skittles, M&M's, Jelly Beans, and colored gumballs.
 • Hobby & Craft Items: Wooden beads, plastic tokens, buttons, marbles, and small LEGO bricks.
 • Educational Props: Colored wooden blocks, foam balls, and painted paper discs.
-3.4 identify constraints-PROBLEM DEFINITION VERSION 1.1
-Problem Statement:
-Manual sorting of small, multi-colored cylindrical tokens is slow, repetitive, and susceptible to human error. There is a need for a compact, low-cost, automated sorting system capable of singulating stacked discs, accurately identifying their color in real time despite low-contrast background conditions, and mechanically diverting each unit into its designated category bin without jams or timing drift.
 
-A. Geometric & Mechanical Constraints
+##3.4 identify constraints
+Size constraint: The machine must have a compact structure that fits within the designated prototype dimensions.
+Budget constraint: Components and materials must be affordable and easily available.
+Colour detection: The sensor must reliably distinguish between black and white coins.
+Sorting accuracy: Coins must be directed into their respective collection sections with minimum errors.
+Conveyor speed: The belt speed must allow sufficient time for accurate colour detection and sorting.
+Coin alignment: The feeder must ensure coins enter the conveyor belt in a controlled manner.
 
-• Fixed Disc Dimensions: The vertical acrylic hopper and discharge clearance are strictly limited to flat, cylindrical discs of a specific diameter and uniform thickness. Irregular shapes or warped tokens will jam the gravity feed.
-• Three-Category Limit: With two servo-actuated diverter gates and one end-of-belt drop zone, the physical architecture is strictly constrained to sorting a maximum of three distinct color groups (Bin 1, Bin 2, and Bin 3).
-• Single-File Clearance: The narrow width of the conveyor belt requires strict single-file feeding; the system cannot process side-by-side or overlapping discs.
-• Low-Contrast Background: The conveyor belt surface is matte black, which matches one of the target token colors (as seen on the LCD: Color: Black). The optical sensor operates under a severe contrast constraint and must distinguish subtle differences in surface reflectivity between the black belt and a black disc.
-• Ambient Light Interference: Because the sensor housing uses clear acrylic walls without an opaque shroud, external room lighting or glare can skew RGB sensor readings and cause misclassification.
-C. Control & Timing Constraints
+##3.5 establish functions
+Feed coins: Release coins onto the conveyor belt in a controlled manner.
+Transport coins: Move coins from the feeding section to the detection section.
+Detect colour: Identify whether the coin is black or white using a colour sensor.
+Process signal: Send the detected colour information to the controller.
+Control sorting mechanism: Activate the sorting mechanism according to the detected colour.
+Separate coins: Direct black and white coins into their respective paths.
+Collect coins: Store the sorted coins in separate collection compartments.
 
-• Open-Loop Belt Synchronization: There is no rotary encoder visible on the conveyor rollers. The Arduino must rely on fixed time delays (delay() or millis()) calculated from an assumed constant belt speed to trigger the servos at the exact moment a disc arrives.
-• Single-Core Sequential Processing: The [Arduino UNO](https://en.wikipedia.org/wiki/Arduino_Uno) executes code sequentially. Updating the I2C LCD screen, reading sensor frequencies, and driving PWM signals for two SG90 servos simultaneously imposes strict processing speed limits on how fast the belt can run.
-• Servo Actuation Speed & Torque: Micro-servos (SG90) have limited sweep speed and torque. Discs must be spaced far enough apart on the belt so the yellow diverter arm can sweep out and retract completely before the next disc arrives.
