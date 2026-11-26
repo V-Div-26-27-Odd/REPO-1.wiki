@@ -36,7 +36,7 @@ NEED STATEMENT
 
 
 
-//3.2 basic survey and requirements
+## 3.2 basic survey and requirements
 
 1. Basic Preliminary Survey
 
@@ -71,7 +71,7 @@ Software & Calibration Requirements
 • Calibration Routine: A test sketch to record baseline Red, Green, and Blue pulse-width values for each target color under final operating lighting.
 • Threshold Logic: Conditional statements (if-else or switch-case) in the main loop to map measured RGB ranges to specific servo angles.
 
-##3.3 identifying clients objectives
+## 3.3 identifying clients objectives
 
 Key Clients and Target Industries
 
@@ -96,7 +96,7 @@ Common Objects Sorted by Scale
 • Hobby & Craft Items: Wooden beads, plastic tokens, buttons, marbles, and small LEGO bricks.
 • Educational Props: Colored wooden blocks, foam balls, and painted paper discs.
 
-##3.4 identify constraints
+## 3.4 identify constraints
 Size constraint: The machine must have a compact structure that fits within the designated prototype dimensions.
 Budget constraint: Components and materials must be affordable and easily available.
 Colour detection: The sensor must reliably distinguish between black and white coins.
@@ -104,7 +104,7 @@ Sorting accuracy: Coins must be directed into their respective collection sectio
 Conveyor speed: The belt speed must allow sufficient time for accurate colour detection and sorting.
 Coin alignment: The feeder must ensure coins enter the conveyor belt in a controlled manner.
 
-##3.5 establish functions
+## 3.5 establish functions
 Feed coins: Release coins onto the conveyor belt in a controlled manner.
 Transport coins: Move coins from the feeding section to the detection section.
 Detect colour: Identify whether the coin is black or white using a colour sensor.
