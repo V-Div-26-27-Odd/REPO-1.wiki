@@ -1,5 +1,5 @@
 COLOR SORTING MACHINE 
-## 6.1:LOW CHART
+## 6.1:FLOW CHART
 <img width="1122" height="726" alt="image" src="https://github.com/user-attachments/assets/bcad2d54-9ab1-4e9c-8606-4e4019b00be1" />
 
 ## 6.2:DIAGRAM OF EACH COMPONENT
