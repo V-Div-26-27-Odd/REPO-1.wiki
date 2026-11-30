@@ -1,5 +1,5 @@
 COLOR SORTING MACHINE :-
-## 1.FLOW CHART:-
+## FLOW CHART:-
 <img width="1122" height="726" alt="image" src="https://github.com/user-attachments/assets/bcad2d54-9ab1-4e9c-8606-4e4019b00be1" />
 
 ## 2.DIAGRAM OF EACH COMPONENT:-
@@ -7,12 +7,12 @@ COLOR SORTING MACHINE :-
 <img width="711" height="482" alt="image of component jpg" src="https://github.com/user-attachments/assets/70975856-8f6f-4f1a-a480-4c1c36521e00" />
 <img width="1024" height="1045" alt="adopter" src="https://github.com/user-attachments/assets/87b8fc5e-0180-45c6-bb7e-8bfbf3180c5f" />
 
-## 3.BILL OF MATERIAL:
+## BILL OF MATERIAL:
 <img width="913" height="471" alt="image" src="https://github.com/user-attachments/assets/c05840eb-e17a-4f3a-b2ed-a865d7f8d7dc" />
 	
 		
 
-## 4.CIRCUIT DIAGRAM:-
+## CIRCUIT DIAGRAM:-
 <img width="1600" height="900" alt="circuit" src="https://github.com/user-attachments/assets/c9374f2a-d8eb-4f8a-8944-8fa11f1bf0cd" />
 
 
