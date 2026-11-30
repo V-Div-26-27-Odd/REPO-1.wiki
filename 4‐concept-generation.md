@@ -13,7 +13,8 @@ The machine performs the following functions:
 Overall Function: To receive mixed coins, detect their colours, sort them automatically and collect them separately.
 
 ## 4.2 function tree
-<img width="1536" height="1024" alt="WhatsApp Image 2026-11-12 at 9 12 56 AM" src="https://github.com/user-attachments/assets/dfce36b8-9911-4e00-98df-4afa224c0ca9" />
+<img width="1024" height="682" alt="image" src="https://github.com/user-attachments/assets/b2747bd1-b7f5-448d-bfe0-8cb820974434" />
+
 
 ## 4.3 morphological chart
 <img width="1536" height="1024" alt="WhatsApp Image 2026-11-12 at 9 12 57 AM" src="https://github.com/user-attachments/assets/ef3bc16a-95cb-4ea1-8713-c5ef3e33884e" />
